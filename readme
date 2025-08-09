@@ -1,0 +1,28 @@
+# Bootcamp Website 🌐
+
+This is a basic responsive website I built as part of my frontend development learning journey. It's designed to simulate a landing page for a fictional coding bootcamp.
+
+## 🛠️ Built With:
+- HTML5
+- CSS3
+- BootStrap
+- Responsive design (media queries)
+
+## 🎯 Features:
+- Hero section with a call-to-action
+- About section explaining the bootcamp
+- Courses or curriculum overview
+- Contact form or footer section
+- Mobile-friendly layout
+
+## 🚀 Purpose:
+This project was created to practice and apply core web development skills, including semantic HTML, CSS layout techniques, and responsive design.
+
+
+
+
+## 📚 Still Improving:
+- Adding JavaScript interactivity
+- Enhancing accessibility
+- Optimizing for performance
+
